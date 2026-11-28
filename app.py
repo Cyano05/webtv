@@ -14,7 +14,7 @@ REFERER = "https://viloud.tv/"
 USER_AGENT = "Mozilla/5.0"
 
 CHANNELS = {
-    "test": "https://app.viloud.tv/hls/channel/d2311b9b980e68003095279e14bacd36.m3u8"
+    "test": "https://app.viloud.tv/hls/channel/sep/d2311b9b980e68003095279e14bacd36/high.m3u8"
 }
 
 ALLOWED_HOSTS = {
