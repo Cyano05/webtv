@@ -10,7 +10,7 @@ from waitress import serve
 
 app = Flask(__name__)
 
-REFERER = "https://viloud.tv"
+REFERER = "https://viloud.tv/"
 USER_AGENT = "Mozilla/5.0"
 
 CHANNELS = {
@@ -18,7 +18,7 @@ CHANNELS = {
 }
 
 ALLOWED_HOSTS = {
-    "https://app.viloud.tv"
+    "app.viloud.tv"
 }
 
 MAX_REDIRECTS = 5
